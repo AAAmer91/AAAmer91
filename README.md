@@ -1,3 +1,5 @@
+![Ahmed Amer - Senior DevOps and Platform Engineer](assets/banner.svg)
+
 # Ahmed Amer
 
 **Senior DevOps & Platform Engineer**
@@ -19,7 +21,7 @@ I design and build engineering platforms that make software delivery faster, mor
 
 ## Selected engineering work
 
-### Enterprise CI/CD and governance
+### [Enterprise CI/CD and governance](projects/enterprise-ci-cd.md)
 
 Repository synchronization and action discovery for restricted enterprise environments.
 
@@ -29,7 +31,7 @@ Repository synchronization and action discovery for restricted enterprise enviro
 
 **Technology:** TypeScript, Node.js, GraphQL, GitHub Enterprise Server.
 
-### Automated software compliance
+### [Automated software compliance](projects/software-compliance.md)
 
 Static analysis, quality gates and ALM integration for automotive software.
 
@@ -40,7 +42,7 @@ Static analysis, quality gates and ALM integration for automotive software.
 
 **Technology:** Python, C#, .NET, Axivion, Codebeamer, GitHub Actions.
 
-### [HexMind](https://github.com/AAAmer91/Hexmind)
+### [HexMind](projects/hexmind.md)
 
 A hexagonal logic puzzle game designed around deduction rather than guessing.
 
@@ -52,7 +54,7 @@ A hexagonal logic puzzle game designed around deduction rather than guessing.
 
 [Source code](https://github.com/AAAmer91/Hexmind) · [Play online](https://hexmind-b6ab8.web.app/)
 
-### PoultryHelper
+### [PoultryHelper](projects/poultryhelper.md)
 
 Agricultural operations management and feed optimization for commercial operations managing over 500,000 birds annually.
 
