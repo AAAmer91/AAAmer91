@@ -113,6 +113,7 @@ I'm a Senior DevOps and Platform Engineer at SEITech Solutions with **5+ years o
 - **Mobile Release Pipelines:** Automated multi-track distribution pipelines using GitHub Actions, Fastlane, and Firebase Test Lab.
 - **Deterministic Solver:** Custom axial/cube coordinate grid engine and solver guaranteeing 100% solvable puzzle generation.
 - **Tech Stack:** `Flutter` · `Dart` · `Riverpod 2.0` · `Fastlane` · `Firebase` · `GitHub Actions`
+- [Play online](https://hexmind-b6ab8.web.app/)
 
 #### 🌾 PoultryHelper — Multi-Platform Agri-Tech System
 *Full-stack production platform serving commercial operations managing 500,000+ birds annually.*
